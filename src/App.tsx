@@ -1,8 +1,9 @@
 import React from "react";
 import KanbanBoard from "./components/KanbanBoard";
-// import ThemeToggle from "./components/ThemeToggle";
-// import FilterBar from "./components/FilterBar";
-// import ProgressBar from "./components/ProgressBar";
+import ProgressBar from "./components/ProgressBar";
+import FilterBar from "./components/FilterBar";
+import ThemeToggle from "./components/ThemeToggle";
+
 
 const App: React.FC = () => {
   return (
@@ -13,10 +14,10 @@ const App: React.FC = () => {
           <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
             Kanban Board
           </h1>
-          {/* <ThemeToggle /> */}
+          <ThemeToggle />
         </div>
-        {/* <FilterBar />
-        <ProgressBar progress={40} /> */}
+        <FilterBar />
+        <ProgressBar progress={40} />
       </header>
 
       {/* Main Content */}
